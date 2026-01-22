@@ -1,0 +1,6 @@
+@Souvenirs_HostAddress = http://localhost:5141
+
+GET {{Souvenirs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
